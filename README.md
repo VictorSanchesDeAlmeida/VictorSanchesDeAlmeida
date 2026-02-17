@@ -73,7 +73,7 @@ Full-Stack Developer focused on scalable web applications
 ## 🌎 Connect with me
 
 <p>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.linkedin.com/in/v%C3%ADctor-sanches-de-almeida-1220321b7">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
