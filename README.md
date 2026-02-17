@@ -45,17 +45,12 @@ Full-Stack Developer focused on scalable web applications
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img 
-    height="170" 
-    src="https://github-readme-stats.vercel.app/api?username=VictorSanchesDeAlmeida&show_icons=true&theme=radical&hide_border=true"
-  />
-  <img 
-    height="170" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorSanchesDeAlmeida&layout=compact&theme=radical&hide_border=true"
-  />
+  <a href="https://github.com/VictorSanchesDeAlmeida">
+    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VictorSanchesDeAlmeida&theme=tokyonight" />
+  </a>
 </p>
 
 ---
