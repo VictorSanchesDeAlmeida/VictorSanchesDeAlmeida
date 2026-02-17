@@ -1,31 +1,91 @@
-# Oi 👋 Eu sou o Victor Sanches!
+<h1 align="center">Hi 👋, I'm Victor Sanches de Almeida</h1>
 
-## Bem-vindos ao meu GitHub.
-
-- 🎓 **Estudante de Engenharia de Software**  
-- 🚀 **Buscando experiência no desenvolvimento Fullstack**  
-- 📫 **Entre em contato:** desenvolvedorvictorsanches@gmail.com  
-<!-- - 🌐 **Redes sociais:** [Meu Portfólio](https://seuportfoliolink.com) -->
+<h3 align="center">
+Full-Stack Developer focused on scalable web applications
+</h3>
 
 ---
 
-## Linguagens e Ferramentas:
+## 🚀 About Me
+
+💻 Full-Stack Developer specialized in **Next.js, React, NestJS and Express**  
+🏗️ Focused on **Clean Architecture, performance and scalability**  
+📚 Constantly learning low-level concepts and system design  
+🎯 Building real-world applications with solid engineering principles  
+
+---
+
+## 🛠️ Tech Stack
+
+### 🚀 Frontend
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" />
+</p>
+
+### 🔥 Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma" />
+</p>
+
+### 🗄️ Database & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,docker,git,github,vscode" />
 </p>
 
 ---
 
-## Redes Sociais:
+## 🧠 Architecture & Principles
+
+- Clean Architecture
+- SOLID
+- DDD (Domain-Driven Design)
+- REST APIs
+- Scalable system design
+- Code quality & best practices
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img 
+    height="170" 
+    src="https://github-readme-stats.vercel.app/api?username=VictorSanchesDeAlmeida&show_icons=true&theme=radical&hide_border=true"
+  />
+  <img 
+    height="170" 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=VictorSanchesDeAlmeida&layout=compact&theme=radical&hide_border=true"
+  />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img 
+    src="https://streak-stats.demolab.com?user=VictorSanchesDeAlmeida&theme=radical&hide_border=true"
+  />
+</p>
+
+---
+
+## 🌎 Connect with me
+
 <p>
-  <a href="https://www.linkedin.com/in/víctor-sanches-de-almeida-1220321b7/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
+
+---
+
+## 💡 Current Focus
+
+Building scalable backend systems with NestJS  
+Improving system design and architecture skills  
+Exploring performance optimization and low-level computing concepts  
+
+---
+
+⭐ Always open to collaboration and new challenges.
