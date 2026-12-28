@@ -1,34 +1,69 @@
-# Victor Sanches de Almeida
+<h1 align="center">Hi 👋, I'm Victor Sanches de Almeida</h1>
 
-Full-stack developer working with TypeScript across web, mobile and APIs (React, Next.js, React Native, NestJS). Outside of that, I like going down to the low level: my current side project is a Game Boy Advance emulator written in Rust.
+<h3 align="center">Full-Stack Developer · Web, Mobile and APIs</h3>
 
-📍 Brazil · Open to remote roles and freelance work · [LinkedIn](https://www.linkedin.com/in/v%C3%ADctor-sanches-de-almeida-1220321b7)
+<p align="center">📍 Brazil · Open to remote roles and freelance work</p>
 
-<!-- Fill in with real, non-confidential facts, then uncomment:
-**At work:** [role] at [company or sector], [years] years. I [what you built or own], used by [number of users / volume], which [measurable result].
--->
+---
 
-## Selected projects
+## 🚀 About Me
 
-### [GBA emulator for Android](https://github.com/VictorSanchesDeAlmeida/gba-emulator-for-android)
-Game Boy Advance emulator with its own Rust core (ARM7TDMI CPU, PPU, APU, DMA, timers), connected to an Expo/React Native app through JNI and Kotlin.
-- The core has no mobile dependencies and is covered by 280+ automated tests.
-- Tracked down a boot hang in commercial games to an interrupt fired before the game had installed its handler, using a custom ARM/Thumb execution tracer.
+💼 Full-stack developer at **Driver ID**, with around **5 years** of professional experience  
+🏗️ Built the **entire front end** of the company's platform and **part of its back end**  
+📲 Built the **front end of all its onboarding flows**  
+🦀 Outside of work, I'm writing a **Game Boy Advance emulator in Rust**
 
-`Rust` `Kotlin` `React Native` `Expo` `FFI`
+---
 
-### [DevShell](https://github.com/VictorSanchesDeAlmeida/terminal)
-Interactive terminal in Go with contextual autocomplete for Git, npm, Expo and Go. Forwards Ctrl+C to the whole process tree, so child processes don't outlive the command.
+## 🛠️ Tech Stack
 
-`Go`
+### 🎨 Frontend & Mobile
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS" />
+</p>
 
-### [Super RPG](https://github.com/VictorSanchesDeAlmeida/super-rpg)
-Virtual tabletop for running RPG campaigns: custom maps, adjustable grid, zoom and pan, tokens that snap to the grid, and D&D 5e character creation.
+### 🔥 Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,postgres" alt="Node.js, NestJS, Express, Prisma, PostgreSQL" />
+</p>
 
-`Next.js` `TypeScript` `Tailwind CSS`
+### 🧪 Side Projects
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,go,python,kotlin" alt="Rust, Go, Python, Kotlin" />
+</p>
 
-## Tools I use
+### 🧰 Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode" alt="Docker, Git, GitHub, VS Code" />
+</p>
 
-**Web and mobile:** TypeScript, React, Next.js, React Native, Tailwind CSS  
-**Backend:** Node.js, NestJS, Express, Prisma, PostgreSQL, Docker  
-**Also:** Rust, Go, Python
+---
+
+## 💡 Featured Projects
+
+### 🎮 [GBA Emulator for Android](https://github.com/VictorSanchesDeAlmeida/gba-emulator-for-android)
+Game Boy Advance emulator with its own Rust core (CPU, graphics, audio, DMA, timers), running in a React Native app. The core is covered by 280+ automated tests.
+
+### 💻 [DevShell](https://github.com/VictorSanchesDeAlmeida/terminal)
+Interactive terminal in Go with contextual autocomplete for Git, npm, Expo and Go.
+
+### 🎲 [Super RPG](https://github.com/VictorSanchesDeAlmeida/super-rpg)
+Virtual tabletop for RPG campaigns, with custom maps, an adjustable grid and D&D 5e character creation.
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=VictorSanchesDeAlmeida&theme=tokyonight&hide_border=true&hide_current_streak=true" alt="Total contributions and longest streak" />
+</p>
+
+---
+
+## 🌎 Connect with Me
+
+<p>
+  <a href="https://www.linkedin.com/in/v%C3%ADctor-sanches-de-almeida-1220321b7">
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+  </a>
+</p>
