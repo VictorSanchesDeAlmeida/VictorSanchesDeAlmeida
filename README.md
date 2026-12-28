@@ -1,86 +1,34 @@
-<h1 align="center">Hi 👋, I'm Victor Sanches de Almeida</h1>
+# Victor Sanches de Almeida
 
-<h3 align="center">
-Full-Stack Developer focused on scalable web applications
-</h3>
+Full-stack developer working with TypeScript across web, mobile and APIs (React, Next.js, React Native, NestJS). Outside of that, I like going down to the low level: my current side project is a Game Boy Advance emulator written in Rust.
 
----
+📍 Brazil · Open to remote roles and freelance work · [LinkedIn](https://www.linkedin.com/in/v%C3%ADctor-sanches-de-almeida-1220321b7)
 
-## 🚀 About Me
+<!-- Fill in with real, non-confidential facts, then uncomment:
+**At work:** [role] at [company or sector], [years] years. I [what you built or own], used by [number of users / volume], which [measurable result].
+-->
 
-💻 Full-Stack Developer specialized in **Next.js, React, NestJS and Express**  
-🏗️ Focused on **Clean Architecture, performance and scalability**  
-📚 Constantly learning low-level concepts and system design  
-🎯 Building real-world applications with solid engineering principles  
+## Selected projects
 
----
+### [GBA emulator for Android](https://github.com/VictorSanchesDeAlmeida/gba-emulator-for-android)
+Game Boy Advance emulator with its own Rust core (ARM7TDMI CPU, PPU, APU, DMA, timers), connected to an Expo/React Native app through JNI and Kotlin.
+- The core has no mobile dependencies and is covered by 280+ automated tests.
+- Tracked down a boot hang in commercial games to an interrupt fired before the game had installed its handler, using a custom ARM/Thumb execution tracer.
 
-## 🛠️ Tech Stack
+`Rust` `Kotlin` `React Native` `Expo` `FFI`
 
-### 🚀 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" />
-</p>
+### [DevShell](https://github.com/VictorSanchesDeAlmeida/terminal)
+Interactive terminal in Go with contextual autocomplete for Git, npm, Expo and Go. Forwards Ctrl+C to the whole process tree, so child processes don't outlive the command.
 
-### 🔥 Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma" />
-</p>
+`Go`
 
-### 🗄️ Database & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,docker,git,github,vscode" />
-</p>
+### [Super RPG](https://github.com/VictorSanchesDeAlmeida/super-rpg)
+Virtual tabletop for running RPG campaigns: custom maps, adjustable grid, zoom and pan, tokens that snap to the grid, and D&D 5e character creation.
 
----
+`Next.js` `TypeScript` `Tailwind CSS`
 
-## 🧠 Architecture & Principles
+## Tools I use
 
-- Clean Architecture
-- SOLID
-- DDD (Domain-Driven Design)
-- REST APIs
-- Scalable system design
-- Code quality & best practices
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/VictorSanchesDeAlmeida">
-    <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VictorSanchesDeAlmeida&theme=tokyonight" />
-  </a>
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img 
-    src="https://streak-stats.demolab.com?user=VictorSanchesDeAlmeida&theme=radical&hide_border=true"
-  />
-</p>
-
----
-
-## 🌎 Connect with me
-
-<p>
-  <a href="https://www.linkedin.com/in/v%C3%ADctor-sanches-de-almeida-1220321b7">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-</p>
-
----
-
-## 💡 Current Focus
-
-Building scalable backend systems with NestJS  
-Improving system design and architecture skills  
-Exploring performance optimization and low-level computing concepts  
-
----
-
-⭐ Always open to collaboration and new challenges.
+**Web and mobile:** TypeScript, React, Next.js, React Native, Tailwind CSS  
+**Backend:** Node.js, NestJS, Express, Prisma, PostgreSQL, Docker  
+**Also:** Rust, Go, Python
